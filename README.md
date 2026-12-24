@@ -13,8 +13,8 @@ Former Credit Risk Model Development Intern at **Citigroup** (US Consumer Cards 
 ### Selected Work
 
 - **SEC 10-K Corrective RAG** — Hybrid dense/sparse retrieval (`Pinecone`, `BM25`, `BGE Cross-Encoder`) in LangGraph over 15 filings from 5 companies with a Python XBRL CSV numerical verifier · **98.6% mean faithfulness**.
-- **[Stock_Trading_Using_RL](https://github.com/narendrapatel6321-dotcom/Stock_Trading_Using_RL)** — Deep RL trading agent achieving **72.99% out-of-sample return** (0.61 Sharpe vs. NIFTY 50: 56.18%, 0.50) and **100.20%** via zero-shot transfer to US large-caps.
-- **[bank_churn_prediction](https://github.com/narendrapatel6321-dotcom/bank_churn_prediction)** — Class-weighted CatBoost ensemble with Reject Inference, WoE/PDP, isotonic calibration, SHAP, and PSI/CSI monitoring · **0.61 recall** under a strict recall constraint.
+- **[Stock_Trading_Using_RL](https://github.com/narendrapatel6321/Stock_Trading_Using_RL)** — Deep RL trading agent achieving **72.99% out-of-sample return** (0.61 Sharpe vs. NIFTY 50: 56.18%, 0.50) and **100.20%** via zero-shot transfer to US large-caps.
+- **[bank_churn_prediction](https://github.com/narendrapatel6321/bank_churn_prediction)** — Class-weighted CatBoost ensemble with Reject Inference, WoE/PDP, isotonic calibration, SHAP, and PSI/CSI monitoring · **0.61 recall** under a strict recall constraint.
 
 ### Stack
 
